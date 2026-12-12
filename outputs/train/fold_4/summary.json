@@ -1,0 +1,16 @@
+{
+  "fold": 4,
+  "best_epoch": 24,
+  "epochs_run": 30,
+  "best_val_dice": 0.9739247182941481,
+  "test_n": 27,
+  "test_dice_mean": 0.9800781508301248,
+  "test_dice_std": 0.006887494035509615,
+  "test_dice_min": 0.953743399972923,
+  "test_iou_mean": 0.9610194579458374,
+  "test_dice_normal": 0.9817694594205464,
+  "test_dice_tb": 0.9776180656076935,
+  "worst_test_id": "MCUCXR_0348_1",
+  "minutes": 51.8,
+  "device": "cpu"
+}

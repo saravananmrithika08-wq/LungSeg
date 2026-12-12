@@ -1,0 +1,8 @@
+# Dataset and generated cache (not redistributed)
+data/cache_256/
+*.pt
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/

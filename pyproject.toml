@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lungseg"
+version = "0.1.0"
+description = "Montgomery County CXR lung segmentation pipeline (data checks, stratified folds, preprocessing cache, and U-Net training)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "pillow",
+    "opencv-contrib-python",
+    "scikit-learn",
+    "matplotlib",
+    "torch>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

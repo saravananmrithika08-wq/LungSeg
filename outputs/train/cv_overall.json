@@ -1,0 +1,11 @@
+{
+  "folds_done": 5,
+  "images_scored": 138,
+  "fold_dice_mean": 0.9729552674663109,
+  "fold_dice_std": 0.004246035552384622,
+  "image_dice_mean": 0.9729248188405797,
+  "image_dice_median": 0.9799675,
+  "image_iou_mean": 0.948025652173913,
+  "dice_normal": 0.979241525,
+  "dice_tb": 0.9642121206896552
+}
